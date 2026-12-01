@@ -1,5 +1,5 @@
 {
-  "generated": 1796027859,
+  "generated": 1796092024,
   "failures": [
     "Providers: Provider feeds unavailable: plex/us"
   ],
@@ -15,27 +15,27 @@
     {
       "group": "group-vodmoviesen",
       "status": "ok",
-      "channels": 64
+      "channels": 60
     },
     {
       "group": "group-musicen",
       "status": "ok",
-      "channels": 15
+      "channels": 12
     },
     {
       "group": "group-newsar",
       "status": "ok",
-      "channels": 23
+      "channels": 22
     },
     {
       "group": "group-news",
       "status": "ok",
-      "channels": 82
+      "channels": 77
     },
     {
       "group": "group-business",
       "status": "ok",
-      "channels": 35
+      "channels": 33
     },
     {
       "group": "group-weather",
@@ -45,12 +45,12 @@
     {
       "group": "group-newses",
       "status": "ok",
-      "channels": 6
+      "channels": 5
     },
     {
       "group": "group-voditaly",
       "status": "ok",
-      "channels": 159
+      "channels": 148
     }
   ]
 }
