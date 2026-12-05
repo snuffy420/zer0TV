@@ -1,5 +1,5 @@
 {
-  "generated": 1796418013,
+  "generated": 1796457608,
   "feeds": [
     {
       "provider": "plutotv",
@@ -7,7 +7,7 @@
       "playlist_channels": 197,
       "guide_channels": 197,
       "exact_id_matches": 197,
-      "fixture_bytes": 872013,
+      "fixture_bytes": 775280,
       "programme_cap_per_station": 48,
       "status": "ok"
     },
@@ -17,7 +17,7 @@
       "playlist_channels": 187,
       "guide_channels": 187,
       "exact_id_matches": 187,
-      "fixture_bytes": 851457,
+      "fixture_bytes": 754027,
       "programme_cap_per_station": 48,
       "status": "ok"
     },
@@ -27,7 +27,7 @@
       "playlist_channels": 256,
       "guide_channels": 255,
       "exact_id_matches": 255,
-      "fixture_bytes": 1189369,
+      "fixture_bytes": 1042298,
       "programme_cap_per_station": 48,
       "status": "ok"
     },
@@ -37,7 +37,7 @@
       "playlist_channels": 256,
       "guide_channels": 255,
       "exact_id_matches": 255,
-      "fixture_bytes": 1189369,
+      "fixture_bytes": 1042298,
       "programme_cap_per_station": 48,
       "status": "ok"
     },
@@ -47,7 +47,7 @@
       "playlist_channels": 204,
       "guide_channels": 204,
       "exact_id_matches": 204,
-      "fixture_bytes": 1002118,
+      "fixture_bytes": 897855,
       "programme_cap_per_station": 48,
       "status": "ok"
     },
@@ -57,7 +57,7 @@
       "playlist_channels": 282,
       "guide_channels": 282,
       "exact_id_matches": 282,
-      "fixture_bytes": 1396142,
+      "fixture_bytes": 1235374,
       "programme_cap_per_station": 48,
       "status": "ok"
     },
@@ -67,7 +67,7 @@
       "playlist_channels": 158,
       "guide_channels": 157,
       "exact_id_matches": 157,
-      "fixture_bytes": 762973,
+      "fixture_bytes": 674591,
       "programme_cap_per_station": 48,
       "status": "ok"
     },
@@ -77,7 +77,7 @@
       "playlist_channels": 144,
       "guide_channels": 144,
       "exact_id_matches": 144,
-      "fixture_bytes": 774926,
+      "fixture_bytes": 686193,
       "programme_cap_per_station": 48,
       "status": "ok"
     },
@@ -85,9 +85,9 @@
       "provider": "plutotv",
       "country": "gb",
       "playlist_channels": 182,
-      "guide_channels": 180,
-      "exact_id_matches": 180,
-      "fixture_bytes": 830727,
+      "guide_channels": 182,
+      "exact_id_matches": 182,
+      "fixture_bytes": 742223,
       "programme_cap_per_station": 48,
       "status": "ok"
     },
@@ -97,7 +97,7 @@
       "playlist_channels": 130,
       "guide_channels": 129,
       "exact_id_matches": 129,
-      "fixture_bytes": 623191,
+      "fixture_bytes": 424350,
       "programme_cap_per_station": 48,
       "status": "ok"
     },
@@ -107,7 +107,7 @@
       "playlist_channels": 203,
       "guide_channels": 203,
       "exact_id_matches": 203,
-      "fixture_bytes": 883921,
+      "fixture_bytes": 787127,
       "programme_cap_per_station": 48,
       "status": "ok"
     },
@@ -117,7 +117,7 @@
       "playlist_channels": 218,
       "guide_channels": 218,
       "exact_id_matches": 218,
-      "fixture_bytes": 1111007,
+      "fixture_bytes": 887372,
       "programme_cap_per_station": 48,
       "status": "ok"
     },
@@ -127,7 +127,7 @@
       "playlist_channels": 240,
       "guide_channels": 240,
       "exact_id_matches": 240,
-      "fixture_bytes": 1216568,
+      "fixture_bytes": 821254,
       "programme_cap_per_station": 48,
       "status": "ok"
     },
@@ -137,7 +137,7 @@
       "playlist_channels": 458,
       "guide_channels": 458,
       "exact_id_matches": 458,
-      "fixture_bytes": 1721976,
+      "fixture_bytes": 1330412,
       "programme_cap_per_station": 48,
       "status": "ok"
     },
@@ -147,7 +147,7 @@
       "playlist_channels": 180,
       "guide_channels": 180,
       "exact_id_matches": 180,
-      "fixture_bytes": 301544,
+      "fixture_bytes": 302235,
       "programme_cap_per_station": 48,
       "status": "ok"
     },
@@ -157,7 +157,7 @@
       "playlist_channels": 293,
       "guide_channels": 293,
       "exact_id_matches": 293,
-      "fixture_bytes": 443835,
+      "fixture_bytes": 453048,
       "programme_cap_per_station": 48,
       "status": "ok"
     },
@@ -167,7 +167,7 @@
       "playlist_channels": 191,
       "guide_channels": 191,
       "exact_id_matches": 191,
-      "fixture_bytes": 317352,
+      "fixture_bytes": 314665,
       "programme_cap_per_station": 48,
       "status": "ok"
     },
@@ -177,7 +177,7 @@
       "playlist_channels": 221,
       "guide_channels": 221,
       "exact_id_matches": 221,
-      "fixture_bytes": 369495,
+      "fixture_bytes": 375310,
       "programme_cap_per_station": 48,
       "status": "ok"
     },
@@ -187,7 +187,7 @@
       "playlist_channels": 194,
       "guide_channels": 194,
       "exact_id_matches": 194,
-      "fixture_bytes": 291777,
+      "fixture_bytes": 299586,
       "programme_cap_per_station": 48,
       "status": "ok"
     },
@@ -197,7 +197,7 @@
       "playlist_channels": 185,
       "guide_channels": 184,
       "exact_id_matches": 184,
-      "fixture_bytes": 298433,
+      "fixture_bytes": 312668,
       "programme_cap_per_station": 48,
       "status": "ok"
     },
@@ -205,9 +205,9 @@
       "provider": "samsungtvplus",
       "country": "gb",
       "playlist_channels": 282,
-      "guide_channels": 281,
-      "exact_id_matches": 281,
-      "fixture_bytes": 427003,
+      "guide_channels": 282,
+      "exact_id_matches": 282,
+      "fixture_bytes": 433417,
       "programme_cap_per_station": 48,
       "status": "ok"
     },
@@ -217,7 +217,7 @@
       "playlist_channels": 205,
       "guide_channels": 202,
       "exact_id_matches": 202,
-      "fixture_bytes": 293125,
+      "fixture_bytes": 300577,
       "programme_cap_per_station": 48,
       "status": "ok"
     },
@@ -227,7 +227,7 @@
       "playlist_channels": 195,
       "guide_channels": 194,
       "exact_id_matches": 194,
-      "fixture_bytes": 298478,
+      "fixture_bytes": 314084,
       "programme_cap_per_station": 48,
       "status": "ok"
     },
@@ -237,7 +237,7 @@
       "playlist_channels": 151,
       "guide_channels": 151,
       "exact_id_matches": 151,
-      "fixture_bytes": 374748,
+      "fixture_bytes": 357846,
       "programme_cap_per_station": 48,
       "status": "ok"
     },
@@ -247,7 +247,7 @@
       "playlist_channels": 593,
       "guide_channels": 593,
       "exact_id_matches": 593,
-      "fixture_bytes": 890007,
+      "fixture_bytes": 905183,
       "programme_cap_per_station": 48,
       "status": "ok"
     },
@@ -255,9 +255,9 @@
       "provider": "plex",
       "country": "au",
       "playlist_channels": 291,
-      "guide_channels": 204,
-      "exact_id_matches": 204,
-      "fixture_bytes": 192397,
+      "guide_channels": 253,
+      "exact_id_matches": 253,
+      "fixture_bytes": 853158,
       "programme_cap_per_station": 48,
       "status": "ok"
     },
@@ -265,9 +265,9 @@
       "provider": "plex",
       "country": "ca",
       "playlist_channels": 460,
-      "guide_channels": 347,
-      "exact_id_matches": 347,
-      "fixture_bytes": 313446,
+      "guide_channels": 414,
+      "exact_id_matches": 414,
+      "fixture_bytes": 1337773,
       "programme_cap_per_station": 48,
       "status": "ok"
     },
@@ -275,9 +275,9 @@
       "provider": "plex",
       "country": "es",
       "playlist_channels": 262,
-      "guide_channels": 179,
-      "exact_id_matches": 179,
-      "fixture_bytes": 161570,
+      "guide_channels": 221,
+      "exact_id_matches": 221,
+      "fixture_bytes": 712947,
       "programme_cap_per_station": 48,
       "status": "ok"
     },
@@ -285,9 +285,9 @@
       "provider": "plex",
       "country": "fr",
       "playlist_channels": 234,
-      "guide_channels": 166,
-      "exact_id_matches": 166,
-      "fixture_bytes": 151860,
+      "guide_channels": 194,
+      "exact_id_matches": 194,
+      "fixture_bytes": 665102,
       "programme_cap_per_station": 48,
       "status": "ok"
     },
@@ -295,9 +295,9 @@
       "provider": "plex",
       "country": "gb",
       "playlist_channels": 367,
-      "guide_channels": 266,
-      "exact_id_matches": 266,
-      "fixture_bytes": 249779,
+      "guide_channels": 327,
+      "exact_id_matches": 327,
+      "fixture_bytes": 1097178,
       "programme_cap_per_station": 48,
       "status": "ok"
     },
@@ -305,9 +305,9 @@
       "provider": "plex",
       "country": "mx",
       "playlist_channels": 274,
-      "guide_channels": 184,
-      "exact_id_matches": 184,
-      "fixture_bytes": 159740,
+      "guide_channels": 234,
+      "exact_id_matches": 234,
+      "fixture_bytes": 716527,
       "programme_cap_per_station": 48,
       "status": "ok"
     },
@@ -315,9 +315,9 @@
       "provider": "plex",
       "country": "nz",
       "playlist_channels": 269,
-      "guide_channels": 190,
-      "exact_id_matches": 190,
-      "fixture_bytes": 180048,
+      "guide_channels": 236,
+      "exact_id_matches": 236,
+      "fixture_bytes": 804724,
       "programme_cap_per_station": 48,
       "status": "ok"
     },
@@ -325,19 +325,19 @@
       "provider": "plex",
       "country": "us",
       "playlist_channels": 695,
-      "guide_channels": 547,
-      "exact_id_matches": 547,
-      "fixture_bytes": 475989,
+      "guide_channels": 652,
+      "exact_id_matches": 652,
+      "fixture_bytes": 2026789,
       "programme_cap_per_station": 48,
       "status": "ok"
     },
     {
       "provider": "tubi",
       "country": "us",
-      "playlist_channels": 175,
-      "guide_channels": 175,
-      "exact_id_matches": 175,
-      "fixture_bytes": 931185,
+      "playlist_channels": 277,
+      "guide_channels": 277,
+      "exact_id_matches": 277,
+      "fixture_bytes": 1412528,
       "programme_cap_per_station": 48,
       "status": "ok"
     }
