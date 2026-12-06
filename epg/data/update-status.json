@@ -1,5 +1,5 @@
 {
-  "generated": 1796543233,
+  "generated": 1796589765,
   "failures": [],
   "groups": [
     {
@@ -13,7 +13,7 @@
     {
       "group": "group-vodmoviesen",
       "status": "ok",
-      "channels": 69
+      "channels": 61
     },
     {
       "group": "group-musicen",
@@ -23,12 +23,12 @@
     {
       "group": "group-newsar",
       "status": "ok",
-      "channels": 26
+      "channels": 27
     },
     {
       "group": "group-news",
       "status": "ok",
-      "channels": 94
+      "channels": 95
     },
     {
       "group": "group-business",
@@ -48,7 +48,7 @@
     {
       "group": "group-voditaly",
       "status": "ok",
-      "channels": 181
+      "channels": 177
     }
   ]
 }
