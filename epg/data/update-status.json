@@ -1,5 +1,5 @@
 {
-  "generated": 1796696063,
+  "generated": 1796755428,
   "failures": [],
   "groups": [
     {
@@ -13,7 +13,7 @@
     {
       "group": "group-vodmoviesen",
       "status": "ok",
-      "channels": 57
+      "channels": 61
     },
     {
       "group": "group-musicen",
@@ -23,32 +23,32 @@
     {
       "group": "group-newsar",
       "status": "ok",
-      "channels": 19
+      "channels": 27
     },
     {
       "group": "group-news",
       "status": "ok",
-      "channels": 65
+      "channels": 88
     },
     {
       "group": "group-business",
       "status": "ok",
-      "channels": 24
+      "channels": 39
     },
     {
       "group": "group-weather",
       "status": "ok",
-      "channels": 10
+      "channels": 12
     },
     {
       "group": "group-newses",
       "status": "ok",
-      "channels": 2
+      "channels": 9
     },
     {
       "group": "group-voditaly",
       "status": "ok",
-      "channels": 130
+      "channels": 179
     }
   ]
 }
