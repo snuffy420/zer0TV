@@ -1,5 +1,5 @@
 {
-  "generated": 1797002366,
+  "generated": 1797068770,
   "failures": [],
   "groups": [
     {
@@ -23,12 +23,12 @@
     {
       "group": "group-newsar",
       "status": "ok",
-      "channels": 27
+      "channels": 26
     },
     {
       "group": "group-news",
       "status": "ok",
-      "channels": 95
+      "channels": 89
     },
     {
       "group": "group-business",
