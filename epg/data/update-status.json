@@ -1,6 +1,8 @@
 {
-  "generated": 1797657985,
-  "failures": [],
+  "generated": 1797683236,
+  "failures": [
+    "Providers: Provider feeds unavailable: tubi/us"
+  ],
   "groups": [
     {
       "group": "group-documentariesar",
@@ -48,7 +50,7 @@
     {
       "group": "group-voditaly",
       "status": "ok",
-      "channels": 174
+      "channels": 181
     }
   ]
 }
