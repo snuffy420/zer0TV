@@ -1,5 +1,5 @@
 {
-  "generated": 1797900415,
+  "generated": 1797948974,
   "failures": [
     "Providers: Provider feeds unavailable: tubi/us"
   ],
@@ -30,7 +30,7 @@
     {
       "group": "group-news",
       "status": "ok",
-      "channels": 93
+      "channels": 92
     },
     {
       "group": "group-business",
