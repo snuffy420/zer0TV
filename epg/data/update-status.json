@@ -1,5 +1,5 @@
 {
-  "generated": 1798006455,
+  "generated": 1798034505,
   "failures": [
     "Providers: Provider feeds unavailable: tubi/us"
   ],
@@ -10,17 +10,18 @@
     },
     {
       "group": "group-documentariesen",
-      "status": "no-public-listings"
+      "status": "ok",
+      "channels": 1
     },
     {
       "group": "group-vodmoviesen",
       "status": "ok",
-      "channels": 67
+      "channels": 69
     },
     {
       "group": "group-musicen",
       "status": "ok",
-      "channels": 9
+      "channels": 15
     },
     {
       "group": "group-newsar",
@@ -30,7 +31,7 @@
     {
       "group": "group-news",
       "status": "ok",
-      "channels": 91
+      "channels": 93
     },
     {
       "group": "group-business",
@@ -50,7 +51,7 @@
     {
       "group": "group-voditaly",
       "status": "ok",
-      "channels": 172
+      "channels": 183
     }
   ]
 }
