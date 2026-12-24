@@ -1,5 +1,5 @@
 {
-  "generated": 1798093225,
+  "generated": 1798121305,
   "failures": [
     "Providers: Provider feeds unavailable: tubi/us"
   ],
@@ -50,7 +50,7 @@
     {
       "group": "group-voditaly",
       "status": "ok",
-      "channels": 176
+      "channels": 184
     }
   ]
 }
