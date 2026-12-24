@@ -1,6 +1,7 @@
 {
-  "generated": 1798121305,
+  "generated": 1798153443,
   "failures": [
+    "Discovery: Country guide discovery returned too few feeds; retaining current manifest",
     "Providers: Provider feeds unavailable: tubi/us"
   ],
   "groups": [
