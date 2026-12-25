@@ -1,21 +1,23 @@
 {
-  "generated": 1798179565,
+  "generated": 1798207553,
   "failures": [
     "Providers: Provider feeds unavailable: tubi/us"
   ],
   "groups": [
     {
       "group": "group-documentariesar",
-      "status": "no-public-listings"
+      "status": "ok",
+      "channels": 1
     },
     {
       "group": "group-documentariesen",
-      "status": "no-public-listings"
+      "status": "ok",
+      "channels": 1
     },
     {
       "group": "group-vodmoviesen",
       "status": "ok",
-      "channels": 69
+      "channels": 70
     },
     {
       "group": "group-musicen",
@@ -25,17 +27,17 @@
     {
       "group": "group-newsar",
       "status": "ok",
-      "channels": 25
+      "channels": 28
     },
     {
       "group": "group-news",
       "status": "ok",
-      "channels": 91
+      "channels": 94
     },
     {
       "group": "group-business",
       "status": "ok",
-      "channels": 37
+      "channels": 39
     },
     {
       "group": "group-weather",
@@ -50,7 +52,7 @@
     {
       "group": "group-voditaly",
       "status": "ok",
-      "channels": 177
+      "channels": 185
     }
   ]
 }
