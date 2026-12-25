@@ -1,7 +1,6 @@
 {
-  "generated": 1798153443,
+  "generated": 1798179565,
   "failures": [
-    "Discovery: Country guide discovery returned too few feeds; retaining current manifest",
     "Providers: Provider feeds unavailable: tubi/us"
   ],
   "groups": [
@@ -31,12 +30,12 @@
     {
       "group": "group-news",
       "status": "ok",
-      "channels": 93
+      "channels": 91
     },
     {
       "group": "group-business",
       "status": "ok",
-      "channels": 38
+      "channels": 37
     },
     {
       "group": "group-weather",
@@ -51,7 +50,7 @@
     {
       "group": "group-voditaly",
       "status": "ok",
-      "channels": 184
+      "channels": 177
     }
   ]
 }

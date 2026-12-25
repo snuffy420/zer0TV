@@ -1,12 +1,12 @@
 {
-  "generated": 1798153244,
+  "generated": 1798179344,
   "feeds": [
     {
       "country": "ae",
       "status": "ok",
       "channels": 44,
       "served": 45,
-      "bytes": 264793,
+      "bytes": 254627,
       "feeds": [
         "https://iptv-epg.org/files/epg-ae.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_AE1.xml.gz",
@@ -20,7 +20,7 @@
       "status": "ok",
       "channels": 22,
       "served": 23,
-      "bytes": 86971,
+      "bytes": 95976,
       "feeds": [
         "https://iptv-epg.org/files/epg-al.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
@@ -33,8 +33,21 @@
       "status": "ok",
       "channels": 10,
       "served": 10,
-      "bytes": 34763,
+      "bytes": 38074,
       "feeds": [
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
+      "country": "ao",
+      "status": "ok",
+      "channels": 11,
+      "served": 11,
+      "bytes": 39131,
+      "feeds": [
+        "https://iptv-epg.org/files/epg-ao.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
@@ -43,9 +56,9 @@
     {
       "country": "ar",
       "status": "ok",
-      "channels": 40,
-      "served": 40,
-      "bytes": 144131,
+      "channels": 41,
+      "served": 41,
+      "bytes": 148226,
       "feeds": [
         "https://iptv-epg.org/files/epg-ar.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
@@ -58,7 +71,7 @@
       "status": "ok",
       "channels": 30,
       "served": 31,
-      "bytes": 138301,
+      "bytes": 142006,
       "feeds": [
         "https://iptv-epg.org/files/epg-at.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_AT1.xml.gz",
@@ -72,7 +85,7 @@
       "status": "ok",
       "channels": 58,
       "served": 60,
-      "bytes": 349468,
+      "bytes": 345449,
       "feeds": [
         "https://iptv-epg.org/files/epg-au.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz",
@@ -87,7 +100,7 @@
       "status": "ok",
       "channels": 19,
       "served": 19,
-      "bytes": 83426,
+      "bytes": 93297,
       "feeds": [
         "https://iptv-epg.org/files/epg-ba.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_BA1.xml.gz",
@@ -101,7 +114,7 @@
       "status": "ok",
       "channels": 10,
       "served": 10,
-      "bytes": 34763,
+      "bytes": 38074,
       "feeds": [
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
@@ -113,7 +126,7 @@
       "status": "ok",
       "channels": 14,
       "served": 15,
-      "bytes": 61143,
+      "bytes": 62026,
       "feeds": [
         "https://iptv-epg.org/files/epg-bd.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
@@ -124,9 +137,9 @@
     {
       "country": "be",
       "status": "ok",
-      "channels": 29,
-      "served": 29,
-      "bytes": 126682,
+      "channels": 30,
+      "served": 30,
+      "bytes": 126494,
       "feeds": [
         "https://iptv-epg.org/files/epg-be.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_BE2.xml.gz",
@@ -135,13 +148,49 @@
       ]
     },
     {
+      "country": "bf",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
+      "feeds": [
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
       "country": "bg",
       "status": "ok",
-      "channels": 45,
-      "served": 47,
-      "bytes": 155392,
+      "channels": 46,
+      "served": 48,
+      "bytes": 159984,
       "feeds": [
         "https://iptv-epg.org/files/epg-bg.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
+      "country": "bi",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
+      "feeds": [
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
+      "country": "bj",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
+      "feeds": [
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
@@ -152,7 +201,7 @@
       "status": "ok",
       "channels": 11,
       "served": 11,
-      "bytes": 37167,
+      "bytes": 40942,
       "feeds": [
         "https://iptv-epg.org/files/epg-bo.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
@@ -165,7 +214,7 @@
       "status": "ok",
       "channels": 57,
       "served": 57,
-      "bytes": 286730,
+      "bytes": 293507,
       "feeds": [
         "https://iptv-epg.org/files/epg-br.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz",
@@ -177,9 +226,22 @@
     {
       "country": "bs",
       "status": "ok",
+      "channels": 13,
+      "served": 13,
+      "bytes": 50554,
+      "feeds": [
+        "https://iptv-epg.org/files/epg-bs.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
+      "country": "bw",
+      "status": "ok",
       "channels": 10,
       "served": 10,
-      "bytes": 34763,
+      "bytes": 38074,
       "feeds": [
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
@@ -191,7 +253,7 @@
       "status": "ok",
       "channels": 15,
       "served": 17,
-      "bytes": 68265,
+      "bytes": 73954,
       "feeds": [
         "https://iptv-epg.org/files/epg-by.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
@@ -202,9 +264,9 @@
     {
       "country": "ca",
       "status": "ok",
-      "channels": 75,
-      "served": 75,
-      "bytes": 330745,
+      "channels": 76,
+      "served": 76,
+      "bytes": 337708,
       "feeds": [
         "https://iptv-epg.org/files/epg-ca.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz",
@@ -216,11 +278,34 @@
     {
       "country": "cd",
       "status": "ok",
-      "channels": 14,
-      "served": 14,
-      "bytes": 45639,
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
       "feeds": [
-        "https://iptv-epg.org/files/epg-cd.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
+      "country": "cf",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
+      "feeds": [
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
+      "country": "cg",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
+      "feeds": [
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
@@ -231,10 +316,22 @@
       "status": "ok",
       "channels": 40,
       "served": 40,
-      "bytes": 222176,
+      "bytes": 228256,
       "feeds": [
         "https://iptv-epg.org/files/epg-ch.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
+      "country": "ci",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
+      "feeds": [
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
@@ -245,7 +342,7 @@
       "status": "ok",
       "channels": 28,
       "served": 29,
-      "bytes": 104420,
+      "bytes": 109382,
       "feeds": [
         "https://iptv-epg.org/files/epg-cl.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz",
@@ -256,11 +353,23 @@
       ]
     },
     {
+      "country": "cm",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
+      "feeds": [
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
       "country": "cn",
       "status": "ok",
       "channels": 40,
       "served": 46,
-      "bytes": 106504,
+      "bytes": 115725,
       "feeds": [
         "https://iptv-epg.org/files/epg-cn.xml.gz",
         "https://epg.pw/xmltv/epg_CN.xml.gz",
@@ -274,7 +383,7 @@
       "status": "ok",
       "channels": 38,
       "served": 39,
-      "bytes": 206108,
+      "bytes": 199131,
       "feeds": [
         "https://iptv-epg.org/files/epg-co.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_CO1.xml.gz",
@@ -288,7 +397,7 @@
       "status": "ok",
       "channels": 17,
       "served": 17,
-      "bytes": 43881,
+      "bytes": 54173,
       "feeds": [
         "https://iptv-epg.org/files/epg-cr.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
@@ -297,12 +406,25 @@
       ]
     },
     {
-      "country": "cw",
+      "country": "cv",
       "status": "ok",
       "channels": 10,
       "served": 10,
-      "bytes": 34763,
+      "bytes": 38074,
       "feeds": [
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
+      "country": "cw",
+      "status": "ok",
+      "channels": 13,
+      "served": 13,
+      "bytes": 50554,
+      "feeds": [
+        "https://iptv-epg.org/files/epg-cw.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
@@ -313,7 +435,7 @@
       "status": "ok",
       "channels": 15,
       "served": 15,
-      "bytes": 58677,
+      "bytes": 64910,
       "feeds": [
         "https://epgshare01.online/epgshare01/epg_ripper_CY1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
@@ -324,9 +446,9 @@
     {
       "country": "cz",
       "status": "ok",
-      "channels": 87,
-      "served": 89,
-      "bytes": 472392,
+      "channels": 88,
+      "served": 90,
+      "bytes": 495231,
       "feeds": [
         "https://iptv-epg.org/files/epg-cz.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz",
@@ -339,10 +461,22 @@
       "status": "ok",
       "channels": 118,
       "served": 124,
-      "bytes": 745542,
+      "bytes": 735676,
       "feeds": [
         "https://iptv-epg.org/files/epg-de.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
+      "country": "dj",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
+      "feeds": [
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
@@ -353,7 +487,7 @@
       "status": "ok",
       "channels": 22,
       "served": 22,
-      "bytes": 105271,
+      "bytes": 117479,
       "feeds": [
         "https://iptv-epg.org/files/epg-dk.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
@@ -366,7 +500,7 @@
       "status": "ok",
       "channels": 19,
       "served": 20,
-      "bytes": 43883,
+      "bytes": 54229,
       "feeds": [
         "https://iptv-epg.org/files/epg-do.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
@@ -379,7 +513,7 @@
       "status": "ok",
       "channels": 18,
       "served": 18,
-      "bytes": 45041,
+      "bytes": 50860,
       "feeds": [
         "https://iptv-epg.org/files/epg-ec.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
@@ -392,7 +526,7 @@
       "status": "ok",
       "channels": 15,
       "served": 16,
-      "bytes": 61043,
+      "bytes": 67579,
       "feeds": [
         "https://iptv-epg.org/files/epg-ee.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
@@ -405,7 +539,7 @@
       "status": "ok",
       "channels": 11,
       "served": 11,
-      "bytes": 43748,
+      "bytes": 47941,
       "feeds": [
         "https://iptv-epg.org/files/epg-eg.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
@@ -414,11 +548,23 @@
       ]
     },
     {
+      "country": "er",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
+      "feeds": [
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
       "country": "es",
       "status": "ok",
-      "channels": 86,
-      "served": 91,
-      "bytes": 427537,
+      "channels": 87,
+      "served": 92,
+      "bytes": 433147,
       "feeds": [
         "https://iptv-epg.org/files/epg-es.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz",
@@ -433,7 +579,7 @@
       "status": "ok",
       "channels": 10,
       "served": 10,
-      "bytes": 34763,
+      "bytes": 38074,
       "feeds": [
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
@@ -445,7 +591,7 @@
       "status": "ok",
       "channels": 32,
       "served": 32,
-      "bytes": 171365,
+      "bytes": 179165,
       "feeds": [
         "https://iptv-epg.org/files/epg-fi.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz",
@@ -457,12 +603,24 @@
     {
       "country": "fr",
       "status": "ok",
-      "channels": 112,
-      "served": 119,
-      "bytes": 564099,
+      "channels": 115,
+      "served": 122,
+      "bytes": 559645,
       "feeds": [
         "https://iptv-epg.org/files/epg-fr.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
+      "country": "ga",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
+      "feeds": [
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
@@ -473,7 +631,7 @@
       "status": "ok",
       "channels": 127,
       "served": 147,
-      "bytes": 650785,
+      "bytes": 676838,
       "feeds": [
         "https://iptv-epg.org/files/epg-gb.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz",
@@ -488,7 +646,7 @@
       "status": "ok",
       "channels": 13,
       "served": 13,
-      "bytes": 50203,
+      "bytes": 53556,
       "feeds": [
         "https://iptv-epg.org/files/epg-ge.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
@@ -499,11 +657,47 @@
     {
       "country": "gh",
       "status": "ok",
-      "channels": 14,
-      "served": 14,
-      "bytes": 40370,
+      "channels": 11,
+      "served": 11,
+      "bytes": 38731,
       "feeds": [
         "https://iptv-epg.org/files/epg-gh.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
+      "country": "gm",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
+      "feeds": [
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
+      "country": "gn",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
+      "feeds": [
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
+      "country": "gq",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
+      "feeds": [
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
@@ -513,8 +707,8 @@
       "country": "gr",
       "status": "ok",
       "channels": 57,
-      "served": 66,
-      "bytes": 253855,
+      "served": 67,
+      "bytes": 271440,
       "feeds": [
         "https://iptv-epg.org/files/epg-gr.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_GR1.xml.gz",
@@ -529,9 +723,21 @@
       "status": "ok",
       "channels": 16,
       "served": 16,
-      "bytes": 57217,
+      "bytes": 60199,
       "feeds": [
         "https://iptv-epg.org/files/epg-gt.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
+      "country": "gw",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
+      "feeds": [
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
@@ -542,7 +748,7 @@
       "status": "ok",
       "channels": 25,
       "served": 25,
-      "bytes": 129481,
+      "bytes": 134952,
       "feeds": [
         "https://iptv-epg.org/files/epg-hk.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz",
@@ -557,7 +763,7 @@
       "status": "ok",
       "channels": 18,
       "served": 18,
-      "bytes": 62080,
+      "bytes": 64867,
       "feeds": [
         "https://iptv-epg.org/files/epg-hn.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
@@ -570,7 +776,7 @@
       "status": "ok",
       "channels": 37,
       "served": 38,
-      "bytes": 180158,
+      "bytes": 215690,
       "feeds": [
         "https://iptv-epg.org/files/epg-hr.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_HR1.xml.gz",
@@ -584,7 +790,7 @@
       "status": "ok",
       "channels": 95,
       "served": 101,
-      "bytes": 575594,
+      "bytes": 541763,
       "feeds": [
         "https://iptv-epg.org/files/epg-hu.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_HU1.xml.gz",
@@ -596,13 +802,12 @@
     {
       "country": "id",
       "status": "ok",
-      "channels": 31,
-      "served": 31,
-      "bytes": 79733,
+      "channels": 41,
+      "served": 41,
+      "bytes": 104006,
       "feeds": [
         "https://iptv-epg.org/files/epg-id.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_ID1.xml.gz",
-        "https://epg.pw/xmltv/epg_ID.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
@@ -613,7 +818,7 @@
       "status": "ok",
       "channels": 16,
       "served": 16,
-      "bytes": 67815,
+      "bytes": 72657,
       "feeds": [
         "https://iptv-epg.org/files/epg-ie.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_IE1.xml.gz",
@@ -627,7 +832,7 @@
       "status": "ok",
       "channels": 31,
       "served": 31,
-      "bytes": 165533,
+      "bytes": 173304,
       "feeds": [
         "https://iptv-epg.org/files/epg-il.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_IL1.xml.gz",
@@ -641,7 +846,7 @@
       "status": "ok",
       "channels": 438,
       "served": 443,
-      "bytes": 3126618,
+      "bytes": 2982613,
       "feeds": [
         "https://iptv-epg.org/files/epg-in.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz",
@@ -657,7 +862,7 @@
       "status": "ok",
       "channels": 13,
       "served": 13,
-      "bytes": 44605,
+      "bytes": 47928,
       "feeds": [
         "https://iptv-epg.org/files/epg-ir.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
@@ -670,7 +875,7 @@
       "status": "ok",
       "channels": 12,
       "served": 12,
-      "bytes": 42421,
+      "bytes": 47191,
       "feeds": [
         "https://iptv-epg.org/files/epg-is.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
@@ -683,7 +888,7 @@
       "status": "ok",
       "channels": 104,
       "served": 127,
-      "bytes": 545008,
+      "bytes": 515604,
       "feeds": [
         "https://iptv-epg.org/files/epg-it.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
@@ -695,9 +900,9 @@
     {
       "country": "jm",
       "status": "ok",
-      "channels": 13,
-      "served": 13,
-      "bytes": 42754,
+      "channels": 16,
+      "served": 16,
+      "bytes": 57136,
       "feeds": [
         "https://iptv-epg.org/files/epg-jm.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_JM1.xml.gz",
@@ -711,7 +916,7 @@
       "status": "ok",
       "channels": 27,
       "served": 28,
-      "bytes": 147310,
+      "bytes": 155857,
       "feeds": [
         "https://iptv-epg.org/files/epg-jp.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz",
@@ -725,12 +930,24 @@
     {
       "country": "ke",
       "status": "ok",
-      "channels": 19,
-      "served": 19,
-      "bytes": 66177,
+      "channels": 17,
+      "served": 17,
+      "bytes": 45857,
       "feeds": [
         "https://iptv-epg.org/files/epg-ke.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_KE1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
+      "country": "km",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
+      "feeds": [
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
@@ -741,7 +958,7 @@
       "status": "ok",
       "channels": 39,
       "served": 39,
-      "bytes": 125373,
+      "bytes": 120494,
       "feeds": [
         "https://iptv-epg.org/files/epg-kr.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_KR1.xml.gz",
@@ -755,9 +972,21 @@
       "status": "ok",
       "channels": 11,
       "served": 12,
-      "bytes": 37155,
+      "bytes": 40358,
       "feeds": [
         "https://epgshare01.online/epgshare01/epg_ripper_KZ1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
+      "country": "lr",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
+      "feeds": [
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
@@ -768,7 +997,7 @@
       "status": "ok",
       "channels": 20,
       "served": 20,
-      "bytes": 86736,
+      "bytes": 89426,
       "feeds": [
         "https://iptv-epg.org/files/epg-lt.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_LT1.xml.gz",
@@ -782,7 +1011,7 @@
       "status": "ok",
       "channels": 16,
       "served": 17,
-      "bytes": 70031,
+      "bytes": 74022,
       "feeds": [
         "https://iptv-epg.org/files/epg-lu.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_LU1.xml.gz",
@@ -796,10 +1025,9 @@
       "status": "ok",
       "channels": 18,
       "served": 18,
-      "bytes": 76267,
+      "bytes": 79612,
       "feeds": [
         "https://iptv-epg.org/files/epg-lv.xml.gz",
-        "https://epgshare01.online/epgshare01/epg_ripper_LV1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
@@ -810,9 +1038,21 @@
       "status": "ok",
       "channels": 12,
       "served": 12,
-      "bytes": 52031,
+      "bytes": 57232,
       "feeds": [
         "https://iptv-epg.org/files/epg-me.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
+      "country": "mg",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
+      "feeds": [
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
@@ -823,9 +1063,21 @@
       "status": "ok",
       "channels": 22,
       "served": 24,
-      "bytes": 113996,
+      "bytes": 114057,
       "feeds": [
         "https://iptv-epg.org/files/epg-mk.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
+      "country": "ml",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
+      "feeds": [
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
@@ -836,7 +1088,7 @@
       "status": "ok",
       "channels": 12,
       "served": 13,
-      "bytes": 38624,
+      "bytes": 42614,
       "feeds": [
         "https://iptv-epg.org/files/epg-mm.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
@@ -849,9 +1101,21 @@
       "status": "ok",
       "channels": 26,
       "served": 29,
-      "bytes": 61486,
+      "bytes": 73744,
       "feeds": [
         "https://epgshare01.online/epgshare01/epg_ripper_MN1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
+      "country": "mr",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
+      "feeds": [
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
@@ -862,9 +1126,33 @@
       "status": "ok",
       "channels": 16,
       "served": 16,
-      "bytes": 63677,
+      "bytes": 70276,
       "feeds": [
         "https://iptv-epg.org/files/epg-mt.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
+      "country": "mu",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
+      "feeds": [
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
+      "country": "mw",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
+      "feeds": [
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
@@ -875,7 +1163,7 @@
       "status": "ok",
       "channels": 38,
       "served": 38,
-      "bytes": 147691,
+      "bytes": 152182,
       "feeds": [
         "https://iptv-epg.org/files/epg-mx.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz",
@@ -889,7 +1177,7 @@
       "status": "ok",
       "channels": 14,
       "served": 14,
-      "bytes": 60679,
+      "bytes": 63212,
       "feeds": [
         "https://iptv-epg.org/files/epg-my.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_MY1.xml.gz",
@@ -900,11 +1188,47 @@
       ]
     },
     {
+      "country": "mz",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
+      "feeds": [
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
+      "country": "na",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
+      "feeds": [
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
+      "country": "ne",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
+      "feeds": [
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
       "country": "ng",
       "status": "ok",
-      "channels": 16,
-      "served": 16,
-      "bytes": 64765,
+      "channels": 14,
+      "served": 14,
+      "bytes": 45418,
       "feeds": [
         "https://iptv-epg.org/files/epg-ng.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_NG1.xml.gz",
@@ -918,7 +1242,7 @@
       "status": "ok",
       "channels": 11,
       "served": 11,
-      "bytes": 37167,
+      "bytes": 40942,
       "feeds": [
         "https://iptv-epg.org/files/epg-ni.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
@@ -929,9 +1253,9 @@
     {
       "country": "nl",
       "status": "ok",
-      "channels": 40,
-      "served": 45,
-      "bytes": 253933,
+      "channels": 43,
+      "served": 48,
+      "bytes": 267825,
       "feeds": [
         "https://iptv-epg.org/files/epg-nl.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz",
@@ -945,7 +1269,7 @@
       "status": "ok",
       "channels": 17,
       "served": 17,
-      "bytes": 84707,
+      "bytes": 82686,
       "feeds": [
         "https://iptv-epg.org/files/epg-no.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
@@ -958,7 +1282,7 @@
       "status": "ok",
       "channels": 19,
       "served": 19,
-      "bytes": 74905,
+      "bytes": 77948,
       "feeds": [
         "https://iptv-epg.org/files/epg-nz.xml.gz",
         "https://epg.pw/xmltv/epg_NZ.xml.gz",
@@ -972,7 +1296,7 @@
       "status": "ok",
       "channels": 11,
       "served": 11,
-      "bytes": 37167,
+      "bytes": 40942,
       "feeds": [
         "https://iptv-epg.org/files/epg-pa.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
@@ -985,7 +1309,7 @@
       "status": "ok",
       "channels": 23,
       "served": 24,
-      "bytes": 89701,
+      "bytes": 88837,
       "feeds": [
         "https://iptv-epg.org/files/epg-pe.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_PE1.xml.gz",
@@ -999,7 +1323,7 @@
       "status": "ok",
       "channels": 14,
       "served": 14,
-      "bytes": 41022,
+      "bytes": 44653,
       "feeds": [
         "https://epgshare01.online/epgshare01/epg_ripper_PH2.xml.gz",
         "https://epg.pw/xmltv/epg_PH.xml.gz",
@@ -1013,7 +1337,7 @@
       "status": "ok",
       "channels": 20,
       "served": 20,
-      "bytes": 106002,
+      "bytes": 109363,
       "feeds": [
         "https://iptv-epg.org/files/epg-pk.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
@@ -1024,9 +1348,9 @@
     {
       "country": "pl",
       "status": "ok",
-      "channels": 116,
-      "served": 117,
-      "bytes": 766274,
+      "channels": 118,
+      "served": 119,
+      "bytes": 765138,
       "feeds": [
         "https://iptv-epg.org/files/epg-pl.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz",
@@ -1040,7 +1364,7 @@
       "status": "ok",
       "channels": 48,
       "served": 48,
-      "bytes": 239905,
+      "bytes": 233366,
       "feeds": [
         "https://iptv-epg.org/files/epg-pt.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz",
@@ -1054,7 +1378,7 @@
       "status": "ok",
       "channels": 18,
       "served": 20,
-      "bytes": 52700,
+      "bytes": 60575,
       "feeds": [
         "https://iptv-epg.org/files/epg-py.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
@@ -1067,7 +1391,7 @@
       "status": "ok",
       "channels": 122,
       "served": 122,
-      "bytes": 445167,
+      "bytes": 436104,
       "feeds": [
         "https://iptv-epg.org/files/epg-ro.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_RO1.xml.gz",
@@ -1082,7 +1406,7 @@
       "status": "ok",
       "channels": 48,
       "served": 48,
-      "bytes": 209527,
+      "bytes": 232718,
       "feeds": [
         "https://iptv-epg.org/files/epg-rs.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_RS1.xml.gz",
@@ -1096,10 +1420,22 @@
       "status": "ok",
       "channels": 93,
       "served": 117,
-      "bytes": 797358,
+      "bytes": 798846,
       "feeds": [
         "https://iptv-epg.org/files/epg-ru.xml.gz",
         "https://epg.pw/xmltv/epg_RU.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
+      "country": "rw",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
+      "feeds": [
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
       ]
@@ -1109,7 +1445,31 @@
       "status": "ok",
       "channels": 10,
       "served": 10,
-      "bytes": 34763,
+      "bytes": 38074,
+      "feeds": [
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
+      "country": "sc",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
+      "feeds": [
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
+      "country": "sd",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
       "feeds": [
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
@@ -1121,7 +1481,7 @@
       "status": "ok",
       "channels": 42,
       "served": 42,
-      "bytes": 160488,
+      "bytes": 162397,
       "feeds": [
         "https://iptv-epg.org/files/epg-se.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
@@ -1134,7 +1494,7 @@
       "status": "ok",
       "channels": 18,
       "served": 18,
-      "bytes": 85962,
+      "bytes": 97047,
       "feeds": [
         "https://iptv-epg.org/files/epg-sg.xml.gz",
         "https://epg.pw/xmltv/epg_SG.xml.gz",
@@ -1148,7 +1508,7 @@
       "status": "ok",
       "channels": 19,
       "served": 19,
-      "bytes": 79245,
+      "bytes": 86483,
       "feeds": [
         "https://iptv-epg.org/files/epg-si.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
@@ -1161,10 +1521,70 @@
       "status": "ok",
       "channels": 38,
       "served": 38,
-      "bytes": 162855,
+      "bytes": 165973,
       "feeds": [
         "https://iptv-epg.org/files/epg-sk.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_SK1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
+      "country": "sl",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
+      "feeds": [
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
+      "country": "sn",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
+      "feeds": [
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
+      "country": "so",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
+      "feeds": [
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
+      "country": "ss",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
+      "feeds": [
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
+      "country": "st",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
+      "feeds": [
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
@@ -1175,7 +1595,7 @@
       "status": "ok",
       "channels": 14,
       "served": 14,
-      "bytes": 49402,
+      "bytes": 53118,
       "feeds": [
         "https://iptv-epg.org/files/epg-sv.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
@@ -1184,11 +1604,47 @@
       ]
     },
     {
+      "country": "sz",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
+      "feeds": [
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
+      "country": "td",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
+      "feeds": [
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
+      "country": "tg",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
+      "feeds": [
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
       "country": "th",
       "status": "ok",
-      "channels": 14,
-      "served": 14,
-      "bytes": 68184,
+      "channels": 15,
+      "served": 15,
+      "bytes": 79293,
       "feeds": [
         "https://iptv-epg.org/files/epg-th.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
@@ -1201,7 +1657,7 @@
       "status": "ok",
       "channels": 74,
       "served": 75,
-      "bytes": 443118,
+      "bytes": 439142,
       "feeds": [
         "https://iptv-epg.org/files/epg-tr.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz",
@@ -1216,7 +1672,7 @@
       "status": "ok",
       "channels": 14,
       "served": 14,
-      "bytes": 48916,
+      "bytes": 52174,
       "feeds": [
         "https://iptv-epg.org/files/epg-tt.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
@@ -1229,7 +1685,7 @@
       "status": "ok",
       "channels": 12,
       "served": 12,
-      "bytes": 39563,
+      "bytes": 43296,
       "feeds": [
         "https://iptv-epg.org/files/epg-tw.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
@@ -1242,7 +1698,7 @@
       "status": "ok",
       "channels": 10,
       "served": 10,
-      "bytes": 34763,
+      "bytes": 38074,
       "feeds": [
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
@@ -1254,7 +1710,7 @@
       "status": "ok",
       "channels": 40,
       "served": 43,
-      "bytes": 127334,
+      "bytes": 127425,
       "feeds": [
         "https://epgshare01.online/epgshare01/epg_ripper_UA1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
@@ -1266,11 +1722,10 @@
     {
       "country": "ug",
       "status": "ok",
-      "channels": 13,
-      "served": 13,
-      "bytes": 37837,
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
       "feeds": [
-        "https://iptv-epg.org/files/epg-ug.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
@@ -1279,9 +1734,9 @@
     {
       "country": "us",
       "status": "ok",
-      "channels": 770,
-      "served": 791,
-      "bytes": 3042000,
+      "channels": 619,
+      "served": 643,
+      "bytes": 2935813,
       "feeds": [
         "https://iptv-epg.org/files/epg-us.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
@@ -1297,7 +1752,7 @@
       "status": "ok",
       "channels": 14,
       "served": 14,
-      "bytes": 47375,
+      "bytes": 52817,
       "feeds": [
         "https://iptv-epg.org/files/epg-uy.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
@@ -1310,7 +1765,7 @@
       "status": "ok",
       "channels": 11,
       "served": 11,
-      "bytes": 40474,
+      "bytes": 43450,
       "feeds": [
         "https://epgshare01.online/epgshare01/epg_ripper_AMCCHANNELS1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
@@ -1323,11 +1778,10 @@
       "status": "ok",
       "channels": 61,
       "served": 62,
-      "bytes": 202053,
+      "bytes": 275898,
       "feeds": [
         "https://iptv-epg.org/files/epg-vn.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_VN1.xml.gz",
-        "https://epg.pw/xmltv/epg_VN.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
@@ -1338,7 +1792,7 @@
       "status": "ok",
       "channels": 17,
       "served": 17,
-      "bytes": 58110,
+      "bytes": 63917,
       "feeds": [
         "https://iptv-epg.org/files/epg-xk.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
@@ -1351,9 +1805,33 @@
       "status": "ok",
       "channels": 18,
       "served": 18,
-      "bytes": 70087,
+      "bytes": 52573,
       "feeds": [
-        "https://epgshare01.online/epgshare01/epg_ripper_ZA1.xml.gz",
+        "https://iptv-epg.org/files/epg-za.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
+      "country": "zm",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
+      "feeds": [
+        "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
+      ]
+    },
+    {
+      "country": "zw",
+      "status": "ok",
+      "channels": 10,
+      "served": 10,
+      "bytes": 38074,
+      "feeds": [
         "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
         "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz"
