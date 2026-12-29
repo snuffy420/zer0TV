@@ -124,10 +124,18 @@
   {
     "id": "samsungtvplus",
     "title": "Samsung TV Plus",
-    "meta": "Live channels and EPG in 11 countries",
+    "meta": "Live channels and EPG in 30 countries",
     "playlistUrl": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_us.m3u",
     "epgUrl": "https://i.mjh.nz/SamsungTVPlus/us.xml.gz",
     "countries": [
+      {
+        "code": "AE",
+        "name": "United Arab Emirates",
+        "flag": "AE",
+        "playlistUrl": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_ae.m3u",
+        "epgUrl": "https://i.mjh.nz/SamsungTVPlus/ae.xml.gz",
+        "liveEpgUrl": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/ae.xml"
+      },
       {
         "code": "AT",
         "name": "Austria",
@@ -135,6 +143,30 @@
         "playlistUrl": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_at.m3u",
         "epgUrl": "https://i.mjh.nz/SamsungTVPlus/at.xml.gz",
         "liveEpgUrl": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/at.xml"
+      },
+      {
+        "code": "AU",
+        "name": "Australia",
+        "flag": "AU",
+        "playlistUrl": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_au.m3u",
+        "epgUrl": "https://i.mjh.nz/SamsungTVPlus/au.xml.gz",
+        "liveEpgUrl": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/au.xml"
+      },
+      {
+        "code": "BE",
+        "name": "Belgium",
+        "flag": "BE",
+        "playlistUrl": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_be.m3u",
+        "epgUrl": "https://i.mjh.nz/SamsungTVPlus/be.xml.gz",
+        "liveEpgUrl": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/be.xml"
+      },
+      {
+        "code": "BR",
+        "name": "Brazil",
+        "flag": "BR",
+        "playlistUrl": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_br.m3u",
+        "epgUrl": "https://i.mjh.nz/SamsungTVPlus/br.xml.gz",
+        "liveEpgUrl": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/br.xml"
       },
       {
         "code": "CA",
@@ -161,12 +193,36 @@
         "liveEpgUrl": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/de.xml"
       },
       {
+        "code": "DK",
+        "name": "Denmark",
+        "flag": "DK",
+        "playlistUrl": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_dk.m3u",
+        "epgUrl": "https://i.mjh.nz/SamsungTVPlus/dk.xml.gz",
+        "liveEpgUrl": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/dk.xml"
+      },
+      {
+        "code": "EG",
+        "name": "Egypt",
+        "flag": "EG",
+        "playlistUrl": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_eg.m3u",
+        "epgUrl": "https://i.mjh.nz/SamsungTVPlus/eg.xml.gz",
+        "liveEpgUrl": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/eg.xml"
+      },
+      {
         "code": "ES",
         "name": "Spain",
         "flag": "ES",
         "playlistUrl": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_es.m3u",
         "epgUrl": "https://i.mjh.nz/SamsungTVPlus/es.xml.gz",
         "liveEpgUrl": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/es.xml"
+      },
+      {
+        "code": "FI",
+        "name": "Finland",
+        "flag": "FI",
+        "playlistUrl": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_fi.m3u",
+        "epgUrl": "https://i.mjh.nz/SamsungTVPlus/fi.xml.gz",
+        "liveEpgUrl": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/fi.xml"
       },
       {
         "code": "FR",
@@ -183,6 +239,14 @@
         "playlistUrl": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_gb.m3u",
         "epgUrl": "https://i.mjh.nz/SamsungTVPlus/gb.xml.gz",
         "liveEpgUrl": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/gb.xml"
+      },
+      {
+        "code": "IE",
+        "name": "Ireland",
+        "flag": "IE",
+        "playlistUrl": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_ie.m3u",
+        "epgUrl": "https://i.mjh.nz/SamsungTVPlus/ie.xml.gz",
+        "liveEpgUrl": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/ie.xml"
       },
       {
         "code": "IN",
@@ -207,6 +271,94 @@
         "playlistUrl": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_kr.m3u",
         "epgUrl": "https://i.mjh.nz/SamsungTVPlus/kr.xml.gz",
         "liveEpgUrl": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/kr.xml"
+      },
+      {
+        "code": "LU",
+        "name": "Luxembourg",
+        "flag": "LU",
+        "playlistUrl": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_lu.m3u",
+        "epgUrl": "https://i.mjh.nz/SamsungTVPlus/lu.xml.gz",
+        "liveEpgUrl": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/lu.xml"
+      },
+      {
+        "code": "MX",
+        "name": "Mexico",
+        "flag": "MX",
+        "playlistUrl": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_mx.m3u",
+        "epgUrl": "https://i.mjh.nz/SamsungTVPlus/mx.xml.gz",
+        "liveEpgUrl": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/mx.xml"
+      },
+      {
+        "code": "NL",
+        "name": "Netherlands",
+        "flag": "NL",
+        "playlistUrl": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_nl.m3u",
+        "epgUrl": "https://i.mjh.nz/SamsungTVPlus/nl.xml.gz",
+        "liveEpgUrl": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/nl.xml"
+      },
+      {
+        "code": "NO",
+        "name": "Norway",
+        "flag": "NO",
+        "playlistUrl": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_no.m3u",
+        "epgUrl": "https://i.mjh.nz/SamsungTVPlus/no.xml.gz",
+        "liveEpgUrl": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/no.xml"
+      },
+      {
+        "code": "NZ",
+        "name": "New Zealand",
+        "flag": "NZ",
+        "playlistUrl": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_nz.m3u",
+        "epgUrl": "https://i.mjh.nz/SamsungTVPlus/nz.xml.gz",
+        "liveEpgUrl": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/nz.xml"
+      },
+      {
+        "code": "PH",
+        "name": "Philippines",
+        "flag": "PH",
+        "playlistUrl": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_ph.m3u",
+        "epgUrl": "https://i.mjh.nz/SamsungTVPlus/ph.xml.gz",
+        "liveEpgUrl": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/ph.xml"
+      },
+      {
+        "code": "PT",
+        "name": "Portugal",
+        "flag": "PT",
+        "playlistUrl": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_pt.m3u",
+        "epgUrl": "https://i.mjh.nz/SamsungTVPlus/pt.xml.gz",
+        "liveEpgUrl": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/pt.xml"
+      },
+      {
+        "code": "SA",
+        "name": "Saudi Arabia",
+        "flag": "SA",
+        "playlistUrl": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_sa.m3u",
+        "epgUrl": "https://i.mjh.nz/SamsungTVPlus/sa.xml.gz",
+        "liveEpgUrl": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/sa.xml"
+      },
+      {
+        "code": "SE",
+        "name": "Sweden",
+        "flag": "SE",
+        "playlistUrl": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_se.m3u",
+        "epgUrl": "https://i.mjh.nz/SamsungTVPlus/se.xml.gz",
+        "liveEpgUrl": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/se.xml"
+      },
+      {
+        "code": "SG",
+        "name": "Singapore",
+        "flag": "SG",
+        "playlistUrl": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_sg.m3u",
+        "epgUrl": "https://i.mjh.nz/SamsungTVPlus/sg.xml.gz",
+        "liveEpgUrl": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/sg.xml"
+      },
+      {
+        "code": "TH",
+        "name": "Thailand",
+        "flag": "TH",
+        "playlistUrl": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_th.m3u",
+        "epgUrl": "https://i.mjh.nz/SamsungTVPlus/th.xml.gz",
+        "liveEpgUrl": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/th.xml"
       },
       {
         "code": "US",

@@ -1,7 +1,7 @@
 {
-  "generated": 1798528811,
+  "generated": 1798574900,
   "failures": [
-    "Providers: Provider feeds unavailable: tubi/us"
+    "Providers: Provider feeds unavailable: samsungtvplus/ie, samsungtvplus/in, samsungtvplus/it, samsungtvplus/kr, samsungtvplus/lu, samsungtvplus/mx, samsungtvplus/nl, samsungtvplus/no, samsungtvplus/nz, samsungtvplus/ph, samsungtvplus/pt, samsungtvplus/sa, samsungtvplus/se, samsungtvplus/sg, samsungtvplus/th, samsungtvplus/us, plex/au, plex/ca, plex/es, plex/fr, plex/gb, plex/mx, plex/nz, plex/us, tubi/us"
   ],
   "groups": [
     {
@@ -15,7 +15,7 @@
     {
       "group": "group-vodmoviesen",
       "status": "ok",
-      "channels": 69
+      "channels": 76
     },
     {
       "group": "group-musicen",
@@ -25,17 +25,17 @@
     {
       "group": "group-newsar",
       "status": "ok",
-      "channels": 27
+      "channels": 36
     },
     {
       "group": "group-news",
       "status": "ok",
-      "channels": 91
+      "channels": 112
     },
     {
       "group": "group-business",
       "status": "ok",
-      "channels": 37
+      "channels": 43
     },
     {
       "group": "group-weather",
@@ -50,7 +50,7 @@
     {
       "group": "group-voditaly",
       "status": "ok",
-      "channels": 176
+      "channels": 200
     }
   ]
 }
