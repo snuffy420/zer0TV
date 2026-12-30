@@ -1,7 +1,7 @@
 {
-  "generated": 1798613021,
+  "generated": 1798674783,
   "failures": [
-    "Providers: Provider feeds unavailable: samsungtvplus/ca, samsungtvplus/ch, samsungtvplus/de, samsungtvplus/dk, samsungtvplus/eg, samsungtvplus/es, samsungtvplus/fi, samsungtvplus/fr, samsungtvplus/gb, samsungtvplus/ie, samsungtvplus/in, samsungtvplus/it, samsungtvplus/kr, samsungtvplus/lu, samsungtvplus/mx, samsungtvplus/nl, samsungtvplus/no, samsungtvplus/nz, samsungtvplus/ph, samsungtvplus/pt, samsungtvplus/sa, samsungtvplus/se, samsungtvplus/sg, samsungtvplus/th, samsungtvplus/us, plex/au, plex/ca, plex/es, plex/fr, plex/gb, plex/mx, plex/nz, plex/us, tubi/us"
+    "Providers: Provider feeds unavailable: samsungtvplus/nz, samsungtvplus/ph, samsungtvplus/pt, samsungtvplus/sa, samsungtvplus/se, samsungtvplus/sg, samsungtvplus/th, samsungtvplus/us, plex/au, plex/ca, plex/es, plex/fr, plex/gb, plex/mx, plex/nz, plex/us, tubi/us"
   ],
   "groups": [
     {
@@ -15,7 +15,7 @@
     {
       "group": "group-vodmoviesen",
       "status": "ok",
-      "channels": 76
+      "channels": 64
     },
     {
       "group": "group-musicen",
@@ -25,32 +25,32 @@
     {
       "group": "group-newsar",
       "status": "ok",
-      "channels": 36
+      "channels": 30
     },
     {
       "group": "group-news",
       "status": "ok",
-      "channels": 112
+      "channels": 87
     },
     {
       "group": "group-business",
       "status": "ok",
-      "channels": 43
+      "channels": 31
     },
     {
       "group": "group-weather",
       "status": "ok",
-      "channels": 12
+      "channels": 7
     },
     {
       "group": "group-newses",
       "status": "ok",
-      "channels": 9
+      "channels": 2
     },
     {
       "group": "group-voditaly",
       "status": "ok",
-      "channels": 200
+      "channels": 164
     }
   ]
 }
