@@ -1,7 +1,7 @@
 {
-  "generated": 1798674783,
+  "generated": 1798699313,
   "failures": [
-    "Providers: Provider feeds unavailable: samsungtvplus/nz, samsungtvplus/ph, samsungtvplus/pt, samsungtvplus/sa, samsungtvplus/se, samsungtvplus/sg, samsungtvplus/th, samsungtvplus/us, plex/au, plex/ca, plex/es, plex/fr, plex/gb, plex/mx, plex/nz, plex/us, tubi/us"
+    "Providers: Provider feeds unavailable: samsungtvplus/in, samsungtvplus/it, samsungtvplus/kr, samsungtvplus/lu, samsungtvplus/mx, samsungtvplus/nl, samsungtvplus/no, samsungtvplus/nz, samsungtvplus/ph, samsungtvplus/pt, samsungtvplus/sa, samsungtvplus/se, samsungtvplus/sg, samsungtvplus/th, samsungtvplus/us, plex/au, plex/ca, plex/es, plex/fr, plex/gb, plex/mx, plex/nz, plex/us, tubi/us"
   ],
   "groups": [
     {
