@@ -1,7 +1,7 @@
 {
-  "generated": 1798699313,
+  "generated": 1798747192,
   "failures": [
-    "Providers: Provider feeds unavailable: samsungtvplus/in, samsungtvplus/it, samsungtvplus/kr, samsungtvplus/lu, samsungtvplus/mx, samsungtvplus/nl, samsungtvplus/no, samsungtvplus/nz, samsungtvplus/ph, samsungtvplus/pt, samsungtvplus/sa, samsungtvplus/se, samsungtvplus/sg, samsungtvplus/th, samsungtvplus/us, plex/au, plex/ca, plex/es, plex/fr, plex/gb, plex/mx, plex/nz, plex/us, tubi/us"
+    "Providers: Provider feeds unavailable: samsungtvplus/ch, samsungtvplus/de, samsungtvplus/dk, samsungtvplus/eg, samsungtvplus/es, samsungtvplus/fi, samsungtvplus/fr, samsungtvplus/gb, samsungtvplus/ie, samsungtvplus/in, samsungtvplus/it, samsungtvplus/kr, samsungtvplus/lu, samsungtvplus/mx, samsungtvplus/nl, samsungtvplus/no, samsungtvplus/nz, samsungtvplus/ph, samsungtvplus/pt, samsungtvplus/sa, samsungtvplus/se, samsungtvplus/sg, samsungtvplus/th, samsungtvplus/us, plex/au, plex/ca, plex/es, plex/fr, plex/gb, plex/mx, plex/nz, plex/us, tubi/us"
   ],
   "groups": [
     {
@@ -50,7 +50,7 @@
     {
       "group": "group-voditaly",
       "status": "ok",
-      "channels": 164
+      "channels": 165
     }
   ]
 }
